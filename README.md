@@ -40,7 +40,7 @@ Every contribution must:
 
 ## Contributing
 
-Contributions are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md).
+Contributions are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md) and the [Code of Conduct](CODE_OF_CONDUCT.md). To report an unsafe instruction privately, see [SECURITY.md](SECURITY.md).
 
 ## Disclaimer
 

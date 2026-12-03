@@ -29,3 +29,6 @@ Add a row for the new tool to the **Contents** table in the README.
 1. Fork, then create a branch: `add/<topic>-<short-name>` or `fix/<short-name>`.
 2. Make your change and fill in the pull request checklist.
 3. One tool per pull request, please.
+4. The maintainer reviews every pull request. Nothing reaches `main` without approval.
+
+By contributing, you agree that your work is licensed under the repository's [MIT License](LICENSE) and that you follow the [Code of Conduct](CODE_OF_CONDUCT.md).
